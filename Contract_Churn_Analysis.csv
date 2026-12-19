@@ -1,0 +1,4 @@
+Contract,Total_Customers,Churned_Customers,Retained_Customers,Churn_Rate_%,Retention_Rate_%
+Month-to-month,3875,1655,2220,42.71,57.29
+One year,1473,166,1307,11.27,88.73
+Two year,1695,48,1647,2.83,97.17
